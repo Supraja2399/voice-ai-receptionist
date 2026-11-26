@@ -1,0 +1,13 @@
+# Python / test artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.venv-telnyx/
+*.egg-info/
+build/
+dist/
+
+# Runtime audit log (written to /tmp by default; never commit samples)
+audit_log.jsonl
+*.jsonl

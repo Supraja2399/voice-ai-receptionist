@@ -1,0 +1,66 @@
+[
+  {
+    "appointment_id": "APT-1001",
+    "patient": "Jordan Ellis",
+    "date": "2026-12-03",
+    "time": "09:30",
+    "service": "Annual physical exam",
+    "doctor": "Dr. Patel"
+  },
+  {
+    "appointment_id": "APT-1002",
+    "patient": "Sam Rivera",
+    "date": "2026-12-03",
+    "time": "11:00",
+    "service": "Diabetes management",
+    "doctor": "Dr. Patel"
+  },
+  {
+    "appointment_id": "APT-1003",
+    "patient": "Alex Morgan",
+    "date": "2026-12-04",
+    "time": "14:00",
+    "service": "Sports physical",
+    "doctor": "Dr. Chen"
+  },
+  {
+    "appointment_id": "APT-1004",
+    "patient": "Taylor Brooks",
+    "date": "2026-12-04",
+    "time": "10:15",
+    "service": "Pediatric checkup",
+    "doctor": "Dr. Okafor"
+  },
+  {
+    "appointment_id": "APT-1005",
+    "patient": "Jamie Lee",
+    "date": "2026-12-05",
+    "time": "08:45",
+    "service": "Blood pressure screening",
+    "doctor": "Nurse Rivera"
+  },
+  {
+    "appointment_id": "APT-1006",
+    "patient": "Casey Nguyen",
+    "date": "2026-12-05",
+    "time": "13:30",
+    "service": "Telehealth video visit",
+    "doctor": "Dr. Chen"
+  },
+  {
+    "appointment_id": "APT-1007",
+    "patient": "Robin Patel",
+    "date": "2026-12-07",
+    "time": "09:00",
+    "service": "Women's health services",
+    "doctor": "Dr. Chen"
+  },
+  {
+    "appointment_id": "APT-1008",
+    "patient": "Drew Carter",
+    "date": "2026-12-07",
+    "time": "15:45",
+    "service": "Laboratory blood work",
+    "doctor": "Nurse Alvarez"
+  }
+]
