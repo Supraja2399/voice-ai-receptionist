@@ -1,15 +1,4 @@
-# Voice AI Receptionist — Telnyx Call Control Simulation
-
-Proof project for the **Telnyx — Forward Deployed Engineer (Remote)**
-application, verified live Nov 26, 2026 on Telnyx's Greenhouse board:
-https://job-boards.greenhouse.io/telnyx54/jobs/7638348003
-
-> **SIMULATION — read this first.** This repo emulates the *pattern* of a
-> Telnyx Call Control / AI Assistant integration using synthetic data.
-> There is no Telnyx account, no phone number, and no real call here.
-> Nothing in this repo is a Telnyx deployment, and nothing in it claims
-> Telnyx production experience. The fictional clinic, callers,
-> appointments, and SIP traces are all synthetic.
+# Voice AI Receptionist — Call Control Simulation
 
 ## What it is
 
@@ -50,6 +39,19 @@ synthetic SIP traces (INVITE/100/180/200/ACK/BYE and failure cases:
 and explains each failure in plain language with a suggested fix,
 grounded in a synthetic SIP-troubleshooting knowledge base via the same
 TF-IDF retrieval, with its own frozen eval.
+
+## Background
+
+Proof project for the **Telnyx — Forward Deployed Engineer (Remote)**
+application, verified live Nov 26, 2026 on Telnyx's Greenhouse board:
+https://job-boards.greenhouse.io/telnyx54/jobs/7638348003
+
+> **SIMULATION — read this first.** This repo emulates the *pattern* of a
+> Telnyx Call Control / AI Assistant integration using synthetic data.
+> There is no Telnyx account, no phone number, and no real call here.
+> Nothing in this repo is a Telnyx deployment, and nothing in it claims
+> Telnyx production experience. The fictional clinic, callers,
+> appointments, and SIP traces are all synthetic.
 
 ## Verified numbers (re-run from scratch, Nov 26, 2026)
 
